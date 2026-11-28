@@ -1,0 +1,12 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+pydantic==2.11.3
+supabase==2.15.0
+numpy>=1.26.0,<2.0.0
+soundfile==0.13.1
+torch>=2.4.0
+torchaudio>=2.4.0
+kokoro>=0.9.4
+misaki[en,ja,zh]>=0.9.4
+chatterbox-tts>=0.1.1
